@@ -75,7 +75,7 @@
 		{
 			"binding": "DB",
 			"database_name": "vibesdk-db",
-			"database_id": "225d2352-5cbe-41b7-a54a-0009f5689cdb",
+			"database_id": "e6efad3a-0fa1-47f9-8084-5c1701e88c34",
 			"migrations_dir": "migrations",
 			"remote": true
 		}
